@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Your Melody — No. 704</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1024px; height:1024px; overflow:hidden; background:#070b18; font-family: Georgia, 'Times New Roman', serif; }
+  .frame-outer { width:1024px; height:1024px; padding:28px; background:#070b18; }
+  .frame-gold { width:100%; height:100%; border:3px solid #c9a44a; padding:10px; }
+  .frame-inner { width:100%; height:100%; border:1.5px solid #c9a44a; display:flex; flex-direction:column; align-items:center; padding:40px 40px 34px; background: radial-gradient(ellipse at 50% 30%, #101a33 0%, #070b18 70%); }
+  .kicker { color:#c9a44a; font-size:21px; letter-spacing:9px; text-transform:uppercase; text-align:center; margin-top:4px; }
+  .title { color:#f5edd6; font-size:72px; font-weight:normal; text-align:center; margin-top:12px; letter-spacing:2px; }
+  .melody-no { color:#d4af37; font-size:96px; font-weight:bold; text-align:center; margin-top:4px; letter-spacing:1px; line-height:1.05; }
+  .rule { width:120px; height:2px; background:#c9a44a; margin:20px auto 4px; }
+  .melody-block { margin:auto 0; display:flex; flex-direction:column; align-items:center; width:100%; }
+  .staff-wrap { width:100%; }
+  .notes-label { color:#c9a44a; font-size:17px; letter-spacing:6px; text-transform:uppercase; text-align:center; margin-top:18px; }
+  .chips { color:#f8f1dc; font-size:46px; text-align:center; margin-top:12px; letter-spacing:1px; white-space:nowrap; }
+  .chips .dot { color:#c9a44a; }
+  .footer { color:#a99f83; font-size:18px; text-align:center; letter-spacing:2px; padding-top:20px; }
+</style>
+</head>
+<body>
+<div class="frame-outer"><div class="frame-gold"><div class="frame-inner">
+  <div class="kicker">Symphony &nbsp;·&nbsp; Prelude</div>
+  <div class="title">Your Melody</div>
+  <div class="melody-no">Melody No. 704</div>
+  <div class="rule"></div>
+  <div class="melody-block">
+  <div class="staff-wrap">
+    <!-- v2: staff scaled x1.3 from v1 (line spacing 20 -> 26). Pitch offsets from v1 preserved:
+         A4 +50 -> +65, D4 +90 -> +117, C4 +100 -> +130, E4 +80 -> +104, G4 +60 -> +78 (from top line y=60) -->
+    <svg width="862" height="292" viewBox="0 0 862 292" xmlns="http://www.w3.org/2000/svg">
+      <!-- staff lines: top y=60, then 86,112,138,164 bottom -->
+      <g stroke="#e8dfc3" stroke-width="3">
+        <line x1="16" y1="60" x2="846" y2="60"/>
+        <line x1="16" y1="86" x2="846" y2="86"/>
+        <line x1="16" y1="112" x2="846" y2="112"/>
+        <line x1="16" y1="138" x2="846" y2="138"/>
+        <line x1="16" y1="164" x2="846" y2="164"/>
+      </g>
+      <!-- G clef -->
+      <text x="24" y="176" font-size="152" fill="#d4af37" font-family="Georgia, serif">&#119070;</text>
+      <!-- ledger lines for C4 notes (melody notes 3, 6, 8 at x=354, 615, 789), y=190 -->
+      <g stroke="#e8dfc3" stroke-width="3">
+        <line x1="328" y1="190" x2="380" y2="190"/>
+        <line x1="589" y1="190" x2="641" y2="190"/>
+        <line x1="763" y1="190" x2="815" y2="190"/>
+      </g>
+      <!-- Note heads: A4 y=125, D4 y=177, C4 y=190, E4 y=164, G4 y=138 -->
+      <g fill="#f5edd6" stroke="#d4af37" stroke-width="2">
+        <ellipse cx="180" cy="125" rx="18" ry="12.5" transform="rotate(-18 180 125)"/>
+        <ellipse cx="267" cy="177" rx="18" ry="12.5" transform="rotate(-18 267 177)"/>
+        <ellipse cx="354" cy="190" rx="18" ry="12.5" transform="rotate(-18 354 190)"/>
+        <ellipse cx="441" cy="164" rx="18" ry="12.5" transform="rotate(-18 441 164)"/>
+        <ellipse cx="528" cy="138" rx="18" ry="12.5" transform="rotate(-18 528 138)"/>
+        <ellipse cx="615" cy="190" rx="18" ry="12.5" transform="rotate(-18 615 190)"/>
+        <ellipse cx="702" cy="138" rx="18" ry="12.5" transform="rotate(-18 702 138)"/>
+        <ellipse cx="789" cy="190" rx="18" ry="12.5" transform="rotate(-18 789 190)"/>
+      </g>
+      <!-- stems up, attached at right edge of each head, length 74 -->
+      <g stroke="#f5edd6" stroke-width="4.5">
+        <line x1="197" y1="125" x2="197" y2="51"/>
+        <line x1="284" y1="177" x2="284" y2="103"/>
+        <line x1="371" y1="190" x2="371" y2="116"/>
+        <line x1="458" y1="164" x2="458" y2="90"/>
+        <line x1="545" y1="138" x2="545" y2="64"/>
+        <line x1="632" y1="190" x2="632" y2="116"/>
+        <line x1="719" y1="138" x2="719" y2="64"/>
+        <line x1="806" y1="190" x2="806" y2="116"/>
+      </g>
+      <!-- Eighth-note flags for note 3 (C4, stem x=371, top y=116) and note 5 (G4, stem x=545, top y=64):
+           each flag starts AT the stem top, bulges right, and rejoins the stem lower down — one joined shape. -->
+      <g fill="#d4af37">
+        <path d="M371 116 C 397 120, 403 140, 371 162 C 385 146, 386 128, 371 116 Z"/>
+        <path d="M545 64 C 571 68, 577 88, 545 110 C 559 94, 560 76, 545 64 Z"/>
+      </g>
+      <!-- Per-note name labels, x-aligned under each note head -->
+      <g fill="#f8f1dc" font-family="Georgia, serif" font-size="31" font-weight="bold" text-anchor="middle">
+        <text x="180" y="240">A4</text>
+        <text x="267" y="240">D4</text>
+        <text x="354" y="240">C4</text>
+        <text x="441" y="240">E4</text>
+        <text x="528" y="240">G4</text>
+        <text x="615" y="240">C4</text>
+        <text x="702" y="240">G4</text>
+        <text x="789" y="240">C4</text>
+      </g>
+      <!-- Beat values under each label, muted gold: 1, 1, 1/2, 1, 1/2, 1, 1, 1 -->
+      <g fill="#b08d3e" font-family="Georgia, serif" font-size="23" text-anchor="middle">
+        <text x="180" y="272">1</text>
+        <text x="267" y="272">1</text>
+        <text x="354" y="272">&#189;</text>
+        <text x="441" y="272">1</text>
+        <text x="528" y="272">&#189;</text>
+        <text x="615" y="272">1</text>
+        <text x="702" y="272">1</text>
+        <text x="789" y="272">1</text>
+      </g>
+    </svg>
+  </div>
+  <div class="notes-label">Notes</div>
+  <div class="chips">A4 <span class="dot">·</span> D4 <span class="dot">·</span> C4 <span class="dot">·</span> E4 <span class="dot">·</span> G4 <span class="dot">·</span> C4 <span class="dot">·</span> G4 <span class="dot">·</span> C4</div>
+  </div>
+  <div class="footer">Prelude Pass No. 704 &nbsp;·&nbsp; SYMPHONY Prelude &nbsp;·&nbsp; BNB Chain</div>
+</div></div></div>
+</body>
+</html>
